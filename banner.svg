@@ -1,16 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070d"/><stop offset=".55" stop-color="#0a1020"/><stop offset="1" stop-color="#120a24"/></linearGradient>
-<linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-opacity=".07"/></pattern>
-</defs>
-<rect width="1200" height="340" fill="url(#bg)"/><rect width="1200" height="340" fill="url(#grid)"/>
-<circle cx="1080" cy="40" r="200" fill="#6366f1" opacity=".18"><animate attributeName="r" values="180;220;180" dur="6s" repeatCount="indefinite"/></circle>
-<circle cx="90" cy="320" r="160" fill="#0ea5e9" opacity=".14"><animate attributeName="r" values="140;175;140" dur="7s" repeatCount="indefinite"/></circle>
-<rect x="450" y="52" width="300" height="30" rx="15" fill="none" stroke="#38bdf8" stroke-opacity=".5"/>
-<text x="600" y="72" font-family="monospace" font-size="14" fill="#7dd3fc" text-anchor="middle" letter-spacing="3">● SYSTEM ONLINE</text>
-<text x="600" y="160" font-family="-apple-system,Helvetica,Arial" font-size="68" font-weight="800" fill="url(#tx)" text-anchor="middle">YUVRAJ PATHAK</text>
-<text x="600" y="205" font-family="monospace" font-size="20" fill="#cbd5e1" text-anchor="middle" letter-spacing="6">TECH · AI · DISCIPLINE</text>
-<text x="600" y="255" font-family="-apple-system,Helvetica,Arial" font-size="18" font-style="italic" fill="#94a3b8" text-anchor="middle">We built machines to save time. Now they decide how we spend it.</text>
-<rect x="520" y="285" width="160" height="3" rx="1.5" fill="url(#tx)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset=".5" stop-color="#eff6ff"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+<linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#2563eb" flood-opacity="0.18"/></filter></defs>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<circle cx="80" cy="20" r="170" fill="#93c5fd" opacity=".35"><animate attributeName="r" values="155;185;155" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="1140" cy="340" r="190" fill="#c4b5fd" opacity=".35"><animate attributeName="r" values="175;205;175" dur="8s" repeatCount="indefinite"/></circle>
+<rect x="230" y="55" width="740" height="250" rx="42" fill="#ffffff" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".9" filter="url(#soft)"/>
+<rect x="500" y="82" width="200" height="34" rx="17" fill="#2563eb"/>
+<text x="600" y="105" font-family="-apple-system,Helvetica,Arial" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="2">● CREATOR · BUILDER</text>
+<text x="600" y="185" font-family="-apple-system,Helvetica,Arial" font-size="66" font-weight="800" fill="url(#tx)" text-anchor="middle">Yuvraj Pathak</text>
+<text x="600" y="228" font-family="-apple-system,Helvetica,Arial" font-size="23" fill="#334155" text-anchor="middle">Tech · AI · Discipline</text>
+<text x="600" y="268" font-family="-apple-system,Helvetica,Arial" font-size="17" font-style="italic" fill="#64748b" text-anchor="middle">We built machines to save time. Now they decide how we spend it.</text>
 </svg>
