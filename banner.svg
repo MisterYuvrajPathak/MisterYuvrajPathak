@@ -7,8 +7,8 @@
 <circle cx="1140" cy="340" r="190" fill="#c4b5fd" opacity=".35"><animate attributeName="r" values="175;205;175" dur="8s" repeatCount="indefinite"/></circle>
 <rect x="230" y="55" width="740" height="250" rx="42" fill="#ffffff" fill-opacity=".55" stroke="#ffffff" stroke-opacity=".9" filter="url(#soft)"/>
 <rect x="500" y="82" width="200" height="34" rx="17" fill="#2563eb"/>
-<text x="600" y="105" font-family="-apple-system,Helvetica,Arial" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="2">● CREATOR · BUILDER</text>
+<text x="600" y="105" font-family="-apple-system,Helvetica,Arial" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="2">● INDEPENDENT DEVELOPER</text>
 <text x="600" y="185" font-family="-apple-system,Helvetica,Arial" font-size="66" font-weight="800" fill="url(#tx)" text-anchor="middle">Yuvraj Pathak</text>
-<text x="600" y="228" font-family="-apple-system,Helvetica,Arial" font-size="23" fill="#334155" text-anchor="middle">Tech · AI · Discipline</text>
+<text x="600" y="228" font-family="-apple-system,Helvetica,Arial" font-size="23" fill="#334155" text-anchor="middle">UI/UX · Web Tools · AI Products</text>
 <text x="600" y="268" font-family="-apple-system,Helvetica,Arial" font-size="17" font-style="italic" fill="#64748b" text-anchor="middle">We built machines to save time. Now they decide how we spend it.</text>
 </svg>
