@@ -19,6 +19,7 @@ Free tools for creators — designed, built and shipped because I needed them fi
 | Project | What it does |
 |---|---|
 | **[Thumbnail Text Checker](https://github.com/MisterYuvrajPathak/thumbnail-text-checker)** | Preview thumbnail text at real feed sizes before you publish |
+| **[AI Prompt Builder](https://github.com/MisterYuvrajPathak/ai-prompt-builder)** | Turn a rough idea into a strong prompt for ChatGPT, Claude or Gemini |
 
 ### 🛠️ Stack
 
