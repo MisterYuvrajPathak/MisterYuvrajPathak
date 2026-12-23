@@ -18,10 +18,11 @@
   <a href="https://github.com/MisterYuvrajPathak/creator-os"><img src="card-creatoros.svg" width="49%" alt="Creator OS"/></a>
 </p>
 <p align="center">
+  <a href="https://github.com/MisterYuvrajPathak/alpha-trading-lab"><img src="card-alpha.svg" width="49%" alt="Alpha Trading Lab"/></a>
   <a href="https://github.com/MisterYuvrajPathak/thumbnail-text-checker"><img src="card-thumbnail.svg" width="49%" alt="Thumbnail Text Checker"/></a>
-  <a href="https://github.com/MisterYuvrajPathak/ai-prompt-builder"><img src="card-prompt.svg" width="49%" alt="AI Prompt Builder"/></a>
 </p>
 <p align="center">
+  <a href="https://github.com/MisterYuvrajPathak/ai-prompt-builder"><img src="card-prompt.svg" width="49%" alt="AI Prompt Builder"/></a>
   <a href="https://github.com/MisterYuvrajPathak/ai-creator-toolkit"><img src="card-toolkit.svg" width="49%" alt="AI Creator Toolkit"/></a>
 </p>
 
