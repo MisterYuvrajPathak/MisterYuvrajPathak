@@ -53,6 +53,10 @@ the person using them.
   <a href="https://github.com/MisterYuvrajPathak/hook-retention-lab"><img src="card-hook.svg" width="49%" alt="Hook Retention Lab, score the first 3 seconds"/></a>
 </p>
 <p align="center">
+  <a href="https://github.com/MisterYuvrajPathak/backup-bank-os"><img src="card-backup.svg" width="49%" alt="Backup Bank OS, creator backup video bank and off day calculator"/></a>
+  <a href="https://github.com/MisterYuvrajPathak/ai-answer-checker"><img src="card-answer.svg" width="49%" alt="AI Answer Checker, verify AI claims before you trust them"/></a>
+</p>
+<p align="center">
   <a href="https://github.com/MisterYuvrajPathak/ai-creator-toolkit"><img src="card-toolkit.svg" width="49%" alt="AI Creator Toolkit — 50+ copy-paste prompts for creators"/></a>
 </p>
 
