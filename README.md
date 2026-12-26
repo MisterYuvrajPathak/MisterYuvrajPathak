@@ -57,6 +57,10 @@ the person using them.
   <a href="https://github.com/MisterYuvrajPathak/ai-answer-checker"><img src="card-answer.svg" width="49%" alt="AI Answer Checker, verify AI claims before you trust them"/></a>
 </p>
 <p align="center">
+  <a href="https://github.com/MisterYuvrajPathak/reel-audio-lab"><img src="card-reelaudio.svg" width="49%" alt="Reel Audio Lab, reels audio loudness and silence checker"/></a>
+  <a href="https://github.com/MisterYuvrajPathak/phone-test-logger"><img src="card-phonetest.svg" width="49%" alt="Phone Test Logger, honest phone test log and proof card"/></a>
+</p>
+<p align="center">
   <a href="https://github.com/MisterYuvrajPathak/ai-creator-toolkit"><img src="card-toolkit.svg" width="49%" alt="AI Creator Toolkit — 50+ copy-paste prompts for creators"/></a>
 </p>
 
